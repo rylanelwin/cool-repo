@@ -1,7 +1,7 @@
 ---
 layout: default
-title: this is the coolest one yet
-description: some of the other ones are pretty cool but this is the coolest
+title: "this is the coolest one yet"
+description: "some of the other ones are pretty cool but this is the coolest"
 ---
 
 **are you ready**
