@@ -1,5 +1,5 @@
-# This is my cool file
-## I think it is **pretty cool**
+title: [This is my cool file]
+description: [I think it is **pretty cool**]
 
 Reasons why:
 * I said so
