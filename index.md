@@ -1,3 +1,7 @@
+---
+layout: default
+---
+
 title: [This is my cool file]
 description: [I think it is **pretty cool**]
 
