@@ -1,7 +1,8 @@
 ---
 layout: default
-title: this is my cool secret file
 ---
+
+title: [this is my cool secret file]
 
 ![evil](./images/evil.png)
 ![evil](./images/evil.png)
